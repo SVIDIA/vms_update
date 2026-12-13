@@ -2,7 +2,7 @@
 
 The auto-update feed and installer downloads for **SVIDIA VMS**.
 
-**Current version: 9.1.26.336** — [download the installer](https://github.com/SVIDIA/vms_update/releases/latest)
+**Current version: 9.1.26.338** — [download the installer](https://github.com/SVIDIA/vms_update/releases/latest)
 
 An installed copy checks this channel by itself and applies an update overnight (between 01:00 and
 05:00 local time), so there is normally nothing to do here. The download above is for a first
@@ -16,6 +16,21 @@ you want; updates then follow whichever you chose.
 ---
 
 ## What's new
+
+### 9.1.26.338 — 13 December 2026
+
+**Replaced licenses on older (V6) NVRs are detected.** When the license of an older V6 NVR has been
+replaced by a new one, for example after a hardware change or when channels were added, the old
+license is no longer valid. VMS now checks the license of a V6 NVR each time it connects. If the NVR
+still runs a replaced license, VMS shows a *License revoked* message that names the old license and
+the one that replaced it, adds it to *Messages*, and disconnects from that NVR. Install the
+replacement license on the NVR, then right-click the NVR in the tree and choose *Reconnect*.
+
+Only an administrator login can read an NVR's license number. For other users, VMS uses the number it
+last read from that NVR with an administrator login on the same computer. If the NVR's license has
+been changed since, connect to it once as an administrator to update it.
+
+VMS looks for newly replaced licenses once a day. VCore8 NVRs are not affected.
 
 ### 9.1.26.336 — 19 November 2026
 
