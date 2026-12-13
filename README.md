@@ -19,7 +19,7 @@ you want; updates then follow whichever you chose.
 
 ### 9.1.26.338 — 13 December 2026
 
-**Replaced licenses on older (V6) NVRs.** When the license of an V6 NVR has been
+**Replaced licenses on (V6) NVRs.** When the license of an V6 NVR has been
 replaced by a new one, for example after a hardware change or when channels were added, the old
 license is no longer valid. VMS shows a *License revoked* message that names the old license and
 the one that replaced it, adds it to *Messages*, and disconnects from that NVR. Install the
