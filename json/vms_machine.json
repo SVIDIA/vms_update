@@ -1,8 +1,8 @@
 {
   "Name": "VMS",
-  "Version": "9.1.26.338",
-  "URL": "https://github.com/SVIDIA/vms_update/releases/download/v9.1.26.338/vms-setup-9.1.26.338.msi",
+  "Version": "9.1.26.339",
+  "URL": "https://github.com/SVIDIA/vms_update/releases/download/v9.1.26.339/vms-setup-9.1.26.339.msi",
   "INFO_URL": "https://github.com/SVIDIA/vms_update#readme",
-  "SHA256": "b1aa955ab312ba8f1debae0f3da16fe7d77f26a49b25effb2eef06959db96228",
-  "Size": 297058304
+  "SHA256": "cd2c358c8dee287458e98d64f60b7eff3c4398c57a88f174a784290c39f1c3dc",
+  "Size": 297070592
 }
