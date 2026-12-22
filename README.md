@@ -30,6 +30,26 @@ the camera has them. The *Camera* tab shows what is switched on. After you save,
 soon as the camera has taken the new settings, and the result is listed in *Messages*. The NVR needs
 VCore8 version 8.0.2199 or later for this; until it has it, nothing changes.
 
+### 9.1.26.340 — 21 December 2026
+
+**Let the NVR find your cameras.** A VCore8 NVR can now search its own network for cameras, and VMS lets
+you add the ones it finds. Right-click the NVR in the tree and choose *Add Cameras*, or open the new *Add
+Cameras* tab in *NVR Configuration*. Press *Scan*, tick the cameras you want, or drag them onto the slots
+you want them in, and press *Add cameras*. *Add Cameras* on an NVR group does the same for all its NVRs in
+one window.
+
+- **See what you are adding.** Each camera is listed with a picture from it once the NVR can log in to it,
+  and the list tells you which cameras are new, already recorded, need a login, or have no password set yet.
+- **Logins.** *Credentials…* holds the logins the NVR tries on the cameras it finds, in the order you
+  choose. For a single camera, use *Retry login…*.
+- **Other networks.** *Networks…* sets where the NVR looks, including subnets behind a router, and
+  addresses it must never scan.
+- **Nothing is replaced by surprise.** VMS asks before it uses a switched-off slot that still holds another
+  camera, and shows how many channels the NVR's license has left.
+
+You need to be logged on to the NVR as an administrator, and the NVR needs VCore8 version 8.0.2117 or
+later. On other NVRs, *Add Cameras* still opens the list of switched-off cameras, as before.
+
 ### 9.1.26.338 — 13 December 2026
 
 **Replaced licenses on (V6) NVRs.** When the license of an V6 NVR has been
