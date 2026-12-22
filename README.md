@@ -2,7 +2,7 @@
 
 The auto-update feed and installer downloads for **SVIDIA VMS**.
 
-**Current version: 9.1.26.341** — [download the installer](https://github.com/SVIDIA/vms_update/releases/latest)
+**Current version: 9.1.26.342** — [download the installer](https://github.com/SVIDIA/vms_update/releases/latest)
 
 An installed copy checks this channel by itself and applies an update overnight (between 01:00 and
 05:00 local time), so there is normally nothing to do here. The download above is for a first
@@ -16,6 +16,19 @@ you want; updates then follow whichever you chose.
 ---
 
 ## What's new
+
+### 9.1.26.342 — 22 December 2026
+
+**Camera passwords are hidden.** The *Password* field in *Edit Camera Source Settings* (*NVR
+Configuration*, *Camera* tab) no longer shows the camera's password on the screen. Press *Show* beside
+the field to check it and *Hide* to cover it again. It is hidden every time you open the window.
+
+**Uniview cameras: choose what the camera itself looks for.** Some Uniview cameras can detect people and
+vehicles on their own. On a VCore8 NVR that supports it, press *Auto Detect* in the same window to choose
+what the camera detects: people, vehicles, line crossing, an intrusion zone or people counting, as far as
+the camera has them. The *Camera* tab shows what is switched on. After you save, it updates by itself as
+soon as the camera has taken the new settings, and the result is listed in *Messages*. The NVR needs
+VCore8 version 8.0.2199 or later for this; until it has it, nothing changes.
 
 ### 9.1.26.338 — 13 December 2026
 
