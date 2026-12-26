@@ -17,6 +17,28 @@ you want; updates then follow whichever you chose.
 
 ## What's new
 
+### 9.1.26.343 — 26 December 2026
+
+**Open a camera's own web page from VMS.** Some settings of a camera can only be changed on its own web
+page. VMS can now open that page through a VCore8 NVR, so it also works when only the NVR can reach the
+camera, for example when you are in another office. Right-click the camera in the tree and choose *Open
+camera web page*, or use the button with the same name on the *Camera* tab of *NVR Configuration*.
+
+- **Switch it on first.** It is off until an administrator turns on *Allow supervisors to open camera web
+  pages* on the *Preferences* page of the NVR's web configuration.
+- **Automatic login.** On most cameras VMS logs in for you with the login stored on the NVR. If the camera
+  does not accept it, VMS tells you and does not try it again in that window, because many cameras block
+  further logins after a few wrong ones.
+- **After a change.** If you change the camera's password or its video streams there, the NVR needs the same
+  change, or it stops recording that camera. When VMS notices this, it asks whether to open the camera source
+  settings, so you can correct them right away.
+
+You need to be logged on to the NVR as an administrator, and the NVR needs VCore8 version 8.0.2461 or
+later. On other NVRs nothing changes.
+
+The page is shown with the Microsoft Edge WebView2 Runtime. Windows 11 already has it; if it is missing on
+your computer, VMS tells you where to get it.
+
 ### 9.1.26.342 — 22 December 2026
 
 **Camera passwords are hidden.** The *Password* field in *Edit Camera Source Settings* (*NVR
