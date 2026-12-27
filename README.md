@@ -17,6 +17,31 @@ you want; updates then follow whichever you chose.
 
 ## What's new
 
+### 9.1.26.344 — 28 December 2026
+
+**A new, secure login for VCore8 NVRs.** VMS and the NVR now encrypt the whole connection, and VMS checks
+that it is talking to the right NVR. For this, every user chooses a new password once for each NVR, with a
+code from the NVR's administrator.
+
+- **If you use an NVR:** when it supports the new login, VMS tells you after connecting that you need a new
+  password. Enter the code and choose your password, or press *Not Now* and go on working as before; VMS asks
+  again the next time you start it. You can also do it later: right-click the NVR in the tree, choose *Edit
+  Connection* and press *New password with a code...*.
+- **If you manage an NVR:** make the codes on the *Enrollment* page of the NVR's web configuration. Each code
+  is for one user, works once and is valid for 7 days. Once you use the new login yourself, you can also
+  right-click a user on the *Users* tab of *NVR Configuration* and choose *New Code*.
+- **Before you change over:** with a new password, your user name on that NVR works only with programs that
+  know the new login. Older versions of VMS, the mobile apps and SVIDIA Camera Manager do not know it yet. If
+  you need one of them with the same user name, choose *Not Now* for the time being.
+- **Is it secure?** Hover over the NVR in the tree: *Security* shows *Secure* or *Old login, not secure*. If a
+  different NVR ever answers at the address of a secure one, VMS sends it nothing and asks you first.
+
+The NVR needs VCore8 version 8.0.2681 or later. Other NVRs work as before; once a day, connecting to
+one of them can take about 3 seconds longer.
+
+The old login will be switched off in a later version of VCore8. Until then, users without a new password can
+log in as before.
+
 ### 9.1.26.343 — 26 December 2026
 
 **Open a camera's own web page from VMS.** Some settings of a camera can only be changed on its own web
