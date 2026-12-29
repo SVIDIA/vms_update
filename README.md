@@ -31,8 +31,9 @@ code from the NVR's administrator.
   is for one user, works once and is valid for 7 days. Once you use the new login yourself, you can also
   right-click a user on the *Users* tab of *NVR Configuration* and choose *New Code*.
 - **Before you change over:** with a new password, your user name on that NVR works only with programs that
-  know the new login. Older versions of VMS, the mobile apps and SVIDIA Camera Manager do not know it yet. If
-  you need one of them with the same user name, choose *Not Now* for the time being.
+  know the new login. SVIDIA Camera Manager knows it from version 1.26.12.104 on. Older versions of VMS and
+  Camera Manager, and the mobile apps, do not know it yet. If you need one of them with the same user name,
+  choose *Not Now* for the time being.
 - **Is it secure?** Hover over the NVR in the tree: *Security* shows *Secure* or *Old login, not secure*. If a
   different NVR ever answers at the address of a secure one, VMS sends it nothing and asks you first.
 
