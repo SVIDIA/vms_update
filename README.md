@@ -17,6 +17,32 @@ you want; updates then follow whichever you chose.
 
 ## What's new
 
+### 9.1.26.346 — 30 December 2026
+
+**Several NVRs with one public name.** VCore8 NVRs can share one public name (*name*.svidia.net), each with
+its own port. At the first secure connection, VMS now looks up the NVR by its name and port, so another NVR
+with the same name no longer causes a warning about a wrong NVR.
+
+**Fixed:** in the *New Enrollment Code* window, the names of the chosen NVR and user were dark on a dark
+background and hard to read.
+
+**Fixed:** while events of an NVR in another time zone were played, the time in the text shown with an event
+could be wrong by hours.
+
+### 9.1.26.345 — 28 December 2026
+
+**See whose clock a time comes from.** In playback and on live pictures, **S** now stands before the NVR's
+time and **L** before the time of your computer.
+
+- **On the timeline:** you see the NVR's time (**S**). If you play cameras of several NVRs whose clocks
+  differ, for example in different time zones, you see your computer's time (**L**), so that events from all
+  of them line up. Hover over a camera's line to see both times.
+- **Exports stay as they were:** exported videos and pictures, and their file names, have no mark.
+
+**Fixed:** with an NVR in another time zone, live pictures showed your computer's time instead of the NVR's,
+and the quick picture you get by dragging along the timeline with the right mouse button could be from
+another hour.
+
 ### 9.1.26.344 — 28 December 2026
 
 **A new, secure login for VCore8 NVRs.** VMS and the NVR now encrypt the whole connection, and VMS checks
